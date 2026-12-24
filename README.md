@@ -3,8 +3,15 @@
   Data Scientist &nbsp;&bull;&nbsp; Data Analyst &nbsp;&bull;&nbsp; Data Engineer &nbsp;&bull;&nbsp; UI/UX Enthusiast
 </h4>
 
+<p align="center">
+  <a href="https://linkedin.com/in/salsabilla-wachid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://app.notion.com/p/portofolio-salsa/Portofolio-1d4ab464fbc2807fa351d7146eeaf090"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white"/></a>
+  <a href="mailto:salsabillaw04@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
 
 <!--
+<a href="https://medium.com/@aoramaaulia"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white"/></a>
 <h4 align="center">Data Scientist &nbsp;&nbsp;·&nbsp;&nbsp; Data Analyst &nbsp;&nbsp;·&nbsp;&nbsp; Data Engineer &nbsp;&nbsp;·&nbsp;&nbsp; UI/UX Enthusiast</h4>
 <h4 align="center">Data Scientist &emsp;·&emsp; Data Analyst &emsp;·&emsp; Data Engineer &emsp;·&emsp; UI/UX Enthusiast</h4>
 <h4 align="center">
