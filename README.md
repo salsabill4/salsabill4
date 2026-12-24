@@ -1,8 +1,6 @@
-<h1 align="center" style="color:#000000;">Hi, I'm Salsabilla Wachid <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30"></h1>
+<h1 align="center">Hi there! I'm 𝐇𝐞𝐥𝐥𝐨 𝐭𝐡𝐞𝐫fnf𝐞, 𝐟𝐞𝐥𝐥𝐨s <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30"></h1>
 
-<h1 align="center" style="color: #E91E63;">
-  Hi, I'm Salsabilla Wachid <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30">
-</h1>
+
 
 <!--
 **salsabill4/salsabill4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
