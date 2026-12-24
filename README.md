@@ -1,5 +1,5 @@
 <h1 align="center">𝐇𝐢, 𝐭𝐡𝐞𝐫𝐞! 𝐈'𝐦 𝐒𝐚𝐥𝐬𝐚𝐛𝐢𝐥𝐥𝐚 𝐖𝐚𝐜𝐡𝐢𝐝 <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" width="30"></h1>
-<h4 align="center">Data Scientist &nbsp;&nbsp;·&nbsp;&nbsp; Data Analyst &nbsp;&nbsp;·&nbsp;&nbsp; Data Engineer &nbsp;&nbsp;·&nbsp;&nbsp; UI/UX Enthusiast</h4>
+<h4 align="center">Data Scientist &emsp;·&emsp; Data Analyst &emsp;·&emsp; Data Engineer &emsp;·&emsp; UI/UX Enthusiast</h4>
 
 
 <!--
